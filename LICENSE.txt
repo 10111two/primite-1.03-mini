@@ -1,0 +1,88 @@
+Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International
+
+=======================================================================
+
+This repository and its contents are licensed under the Creative Commons 
+Attribution-NonCommercial-NoDerivatives 4.0 International License.
+
+To view a copy of this license, visit:
+https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode
+
+Or send a letter to:
+JN Research FZ-LLC,
+In5 Tech, Dubai Internet City,
+Dubai,
+UAE
+
+=======================================================================
+
+COVERED MATERIALS
+
+This license applies to:
+- Integrity verification scripts (VerifyIntegrity.ps1)
+- Integrity reports for all experiments
+- Random stimuli generation and Random Adaptron Selection code (random_stimuli_adaptrons.py)
+- Documentation and related materials
+
+=======================================================================
+
+YOU ARE FREE TO:
+
+Share — copy and redistribute the material in any medium or format
+
+The licensor cannot revoke these freedoms as long as you follow the 
+license terms.
+
+=======================================================================
+
+UNDER THE FOLLOWING TERMS:
+
+Attribution — You must give appropriate credit, provide a link to the 
+license, and indicate if changes were made. You may do so in any 
+reasonable manner, but not in any way that suggests the licensor 
+endorses you or your use.
+
+NonCommercial — You may not use the material for commercial purposes.
+
+NoDerivatives — If you remix, transform, or build upon the material, 
+you may not distribute the modified material.
+
+No additional restrictions — You may not apply legal terms or 
+technological measures that legally restrict others from doing anything 
+the license permits.
+
+=======================================================================
+
+NOTICES:
+
+You do not have to comply with the license for elements of the material 
+in the public domain or where your use is permitted by an applicable 
+exception or limitation.
+
+No warranties are given. The license may not give you all of the 
+permissions necessary for your intended use. For example, other rights 
+such as publicity, privacy, or moral rights may limit how you use the 
+material.
+
+=======================================================================
+
+INTELLECTUAL PROPERTY DISCLAIMER
+
+JN Research retains all intellectual property and proprietary rights to:
+- Adaptronics technology and methodologies
+- Adaptron units and their implementations
+- Primite systems and architectures
+- Related core algorithms and trade secrets
+
+These proprietary technologies are NOT covered by the CC BY-NC-ND 4.0 
+license. The core implementations and algorithms remain confidential 
+trade secrets of JN Research FZ-LLC.
+
+This repository is shared solely to provide transparency of experimental 
+results and enable independent verification by reviewers. It does not 
+grant any rights to the underlying proprietary Adaptronics technology.
+
+=======================================================================
+
+Copyright (c) 2026 JN Research FZ-LLC. All Rights Reserved
+
